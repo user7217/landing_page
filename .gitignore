@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Wrangler's local state and secrets
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+
+# Node, if you ever add packages
+node_modules/
+
+# Editors and logs
+.vscode/
+.idea/
+*.log
